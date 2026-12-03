@@ -32,11 +32,23 @@ export const Resume: React.FC = () => (
           <a href={profile.telegram.url} target="_blank" rel="noreferrer" className={link}>Telegram {profile.telegram.handle}</a>
         </p>
         <p className="mt-3 text-[16px] text-stone-600">{profile.location}</p>
+        <p className="mt-1 text-[16px] text-stone-600">{profile.workAuthorization}</p>
       </div>
     </header>
 
     <Section id="summary-h" title="Summary">
       <p className="max-w-[62ch] text-[17px] leading-[1.55]">{profile.about}</p>
+    </Section>
+
+    <Section id="skills-h" title="Skills">
+      <dl className="max-w-[62ch] space-y-4 text-[17px] leading-[1.55]">
+        {profile.skills.map((s) => (
+          <div key={s.group}>
+            <dt className="font-semibold">{s.group}</dt>
+            <dd className="mt-1">{s.items}</dd>
+          </div>
+        ))}
+      </dl>
     </Section>
 
     <Section id="experience-h" title="Experience">
@@ -68,6 +80,20 @@ export const Resume: React.FC = () => (
       </ol>
     </Section>
 
+    <Section id="oss-h" title="Open source">
+      <ul>
+        {profile.openSource.map((p) => (
+          <li key={p.name} className="py-4">
+            <h3 className="text-[22px] leading-[1.2]">
+              <a href={p.url} target="_blank" rel="noreferrer" className={link}>{p.name}</a>
+              <span className="ml-2 text-[16px] font-normal text-stone-600">{p.role}</span>
+            </h3>
+            <p className="mt-1 max-w-[62ch] text-[17px] leading-[1.55]">{p.details}</p>
+          </li>
+        ))}
+      </ul>
+    </Section>
+
     <Section id="certs-h" title="Certifications">
       <ul>
         {profile.certifications?.map((cert, index) => (
@@ -96,6 +122,10 @@ export const Resume: React.FC = () => (
           </li>
         ))}
       </ul>
+    </Section>
+
+    <Section id="languages-h" title="Languages">
+      <p className="text-[17px] leading-[1.55]">{profile.languages}</p>
     </Section>
   </div>
 );

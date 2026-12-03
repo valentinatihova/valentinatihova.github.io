@@ -80,7 +80,7 @@ function RootTemplate() {
       <div style={{ marginTop: 28, fontFamily: 'Inter Tight', fontWeight: 600, fontSize: 84, lineHeight: 1.0, letterSpacing: -3, display: 'flex' }}>
         <span>I find where a product&apos;s data misleads people, and fix it.</span>
       </div>
-      <Footer left="Valentina Tihova · Valencia, Spain" />
+      <Footer left="Valentina Tihova · Tbilisi, Georgia" />
     </Card>
   );
 }
