@@ -4,12 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Valentina Tihova - Data &amp; AI Analyst</title>
-    <!-- Printable copy of /resume/; keep it out of search results -->
+    <!-- Public cut of the private master CV: no client incident figures. Printable copy of /resume/; keep it out of search results. -->
     <meta name="robots" content="noindex">
-    <meta
-      name="description"
-      content="CV for Valentina Tihova, Data & AI Analyst."
-    />
     <style>
       :root {
         color-scheme: light;
@@ -29,38 +25,38 @@
         background: var(--bg);
         color: var(--text);
         font-family: Inter, Arial, sans-serif;
-        line-height: 1.55;
+        line-height: 1.5;
+        font-size: 14px;
       }
 
       .page {
         max-width: 920px;
         margin: 0 auto;
-        padding: 48px 28px 64px;
+        padding: 40px 28px 48px;
       }
 
       h1,
       h2,
-      h3,
-      h4 {
+      h3 {
         margin: 0;
       }
 
       h1 {
-        font-size: 2.2rem;
+        font-size: 2rem;
         line-height: 1.1;
       }
 
       h2 {
-        margin-top: 32px;
-        padding-top: 24px;
+        margin-top: 24px;
+        padding-top: 16px;
         border-top: 1px solid var(--line);
-        font-size: 1rem;
+        font-size: 0.9rem;
         letter-spacing: 0.08em;
         text-transform: uppercase;
       }
 
       h3 {
-        font-size: 1.05rem;
+        font-size: 1rem;
       }
 
       p {
@@ -72,12 +68,8 @@
         text-decoration: none;
       }
 
-      a:hover {
-        text-decoration: underline;
-      }
-
       .role {
-        margin-top: 8px;
+        margin-top: 6px;
         font-size: 1.05rem;
         font-weight: 600;
         color: var(--accent);
@@ -87,157 +79,131 @@
       .contact {
         display: flex;
         flex-wrap: wrap;
-        gap: 8px 14px;
-        margin-top: 14px;
+        gap: 6px 14px;
+        margin-top: 10px;
         color: var(--muted);
-        font-size: 0.95rem;
+        font-size: 0.9rem;
       }
 
       .summary {
-        margin-top: 18px;
-        max-width: 860px;
+        margin-top: 14px;
       }
 
       .skills {
         display: grid;
-        gap: 10px;
-        margin-top: 18px;
+        gap: 6px;
+        margin-top: 12px;
       }
 
       .experience {
-        margin-top: 20px;
+        margin-top: 14px;
         display: grid;
-        gap: 22px;
+        gap: 18px;
       }
 
       .job-header {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
-        gap: 8px 16px;
-        margin-bottom: 8px;
+        gap: 4px 16px;
       }
 
       .period {
         color: var(--muted);
-        font-size: 0.95rem;
+        font-size: 0.9rem;
         white-space: nowrap;
       }
 
       .company {
         margin-top: 2px;
         color: var(--muted);
-        font-size: 0.95rem;
+        font-size: 0.9rem;
+      }
+
+      .group {
+        margin-top: 10px;
+        font-weight: 600;
+        font-size: 0.9rem;
       }
 
       ul {
-        margin: 10px 0 0;
+        margin: 6px 0 0;
         padding-left: 20px;
       }
 
       li + li {
-        margin-top: 6px;
+        margin-top: 4px;
       }
 
-      .footer-note {
-        margin-top: 28px;
-        color: var(--muted);
-        font-size: 0.9rem;
-      }
+      @page { size: A4; margin: 14mm 16mm; }
 
-      .toolbar {
-        position: fixed;
-        top: 16px;
-        right: 20px;
-        z-index: 100;
-        display: flex;
-        gap: 8px;
-      }
-
-      .btn {
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        padding: 9px 18px;
-        border-radius: 8px;
-        font-size: 0.85rem;
-        font-weight: 600;
-        letter-spacing: 0.03em;
-        cursor: pointer;
-        border: none;
-        text-decoration: none;
-        transition: opacity 0.15s;
-      }
-
-      .btn:hover { opacity: 0.85; }
-
-      .btn-primary {
-        background: #1d4ed8;
-        color: #fff;
-      }
-
-      .btn-ghost {
-        background: #f3f4f6;
-        color: #374151;
-        border: 1px solid #d1d5db;
-      }
+      .toolbar { max-width: 920px; margin: 0 auto; padding: 16px 24px 0; display: flex; justify-content: space-between; gap: 12px; font-size: 14px; }
+      .toolbar a { color: var(--accent); }
 
       @media print {
-        body {
-          background: #fff;
-        }
+        .toolbar { display: none; }
 
         .page {
           max-width: none;
-          padding: 24px 0 32px;
+          padding: 0;
         }
 
         a {
           color: inherit;
-          text-decoration: none;
         }
 
-        .toolbar {
-          display: none;
+        li,
+        .job-header {
+          break-inside: avoid;
+        }
+
+        h2,
+        .group {
+          break-after: avoid;
         }
       }
     </style>
   </head>
   <body>
-    <div class="toolbar">
-      <a href="/resume" class="btn btn-ghost">← Back to Resume</a>
-      <button class="btn btn-primary" onclick="window.print()">
-        ↓ Download PDF
-      </button>
-    </div>
+    <nav class="toolbar">
+      <a href="/resume/">← Back to resume</a>
+      <a href="/Valentina_Tihova_CV.pdf" download>Download PDF</a>
+    </nav>
     <main class="page">
       <header>
         <h1>Valentina Tihova</h1>
         <p class="role">Data &amp; AI Analyst</p>
         <div class="meta">
-          <span>Valencia, Spain</span>
+          <span>Tbilisi, Georgia</span>
+          <span>EU citizen (Bulgaria), EU work authorization</span>
+          <span>Remote / hybrid</span>
         </div>
         <div class="contact">
-          <a href="https://www.linkedin.com/in/valentina-tihova/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://t.me/Tihova_Valentina" target="_blank" rel="noreferrer">@Tihova_Valentina</a>
           <a href="mailto:valentina.tikhova1@gmail.com">valentina.tikhova1@gmail.com</a>
+          <a href="https://www.linkedin.com/in/valentina-tihova/">linkedin.com/in/valentina-tihova</a>
+          <a href="https://valentinatihova.com">valentinatihova.com</a>
+          <a href="https://github.com/valentinatihova">github.com/valentinatihova</a>
+          <a href="https://t.me/Tihova_Valentina">Telegram @Tihova_Valentina</a>
         </div>
         <p class="summary">
-          Data and AI analyst, 8+ years. I&apos;ve shipped and run data pipelines, real-time decisioning,
-          reporting, and customer lifecycle work in fintech, retail, and telecom. Day to day: turn requirements into
-          something deployable, then keep it testable and observable. Recent work includes 15+ analytics builds for a
-          large bank and migrating five marketing flows off a legacy CRM to a new stack.
+          Data and AI analyst with 10+ years in banking, telecom and retail, the last 6 in customer data platforms.
+          I have taken two CDPs into production: Salesforce Data 360 with ~866K unified profiles at a retail bank,
+          and a custom CDP that replaced SAS RTDM / MA at a bank with 30M+ customers. I lead both the analysis and
+          the development side of delivery, trace data problems to the exact records, and put tests, monitoring and
+          change control around customer data. I use LLM agents and Claude skills in daily delivery and publish
+          open-source tooling for Data 360 metadata.
         </p>
       </header>
 
       <section>
-        <h2>Technical Skills</h2>
+        <h2>Skills</h2>
         <div class="skills">
-          <p><strong>Data Pipelines &amp; Orchestration:</strong> Apache Airflow, ETL, Docker, Kubernetes (K8s), Kafka</p>
-          <p><strong>Decisioning &amp; MarTech:</strong> Salesforce Data Cloud, Salesforce Marketing Cloud (SFMC), SAS, SAS RTDM</p>
-          <p><strong>Analytics &amp; Reporting:</strong> Power BI, Tableau, Grafana, Matplotlib, DataLens, Datawrapper</p>
-          <p><strong>Languages &amp; Data Work:</strong> Python, SQL (Oracle, Greenplum), Pandas, Numpy, Groovy, VBA</p>
-          <p><strong>Cloud &amp; Tools:</strong> Azure, Azure Databricks, Tarantool, GIT, Jira, Atlassian, Postman, GraphQL, Hyperion</p>
+          <p><strong>Customer data platforms:</strong> Salesforce Data 360 (Data Cloud): data streams, DLO/DMO modelling, identity resolution, Calculated Insights, segmentation, activation, REST and metadata APIs; custom CDP (CM Ocean); SAS RTDM, SAS MA</p>
+          <p><strong>Marketing platforms:</strong> Salesforce Marketing Cloud (Journey Builder, Automation Studio, SQL, AMPscript, SSJS, Data Views); custom channels (Viber, SMS, push) and webhooks</p>
+          <p><strong>AI and LLM:</strong> Claude Code and custom Claude skills (Agent Skills format), LLM agents for code and documentation, structured project memory as LLM context, ML use-case design (propensity, offer acceptance, segmentation)</p>
+          <p><strong>Engineering:</strong> Python (Pandas, NumPy, scripts, services), Apache Airflow (DAGs), Apache Flink, Kafka, SQL (Oracle, PostgreSQL, Greenplum, SFMC SQL), Tarantool, Apex, Groovy, VBA, Docker, Kubernetes, REST / OAuth, GraphQL, Git, CI with GitHub Actions</p>
+          <p><strong>Quality and operations:</strong> automated functional and load testing (SoapUI, Postman), data freshness monitoring, incident root-cause analysis, release acceptance criteria; Jira, Confluence</p>
+          <p><strong>Analytics:</strong> Azure Databricks, Power BI, Tableau, Grafana, DataLens, Datawrapper, Matplotlib, A/B testing and control groups, Oracle Hyperion</p>
         </div>
       </section>
 
@@ -247,16 +213,42 @@
           <article>
             <div class="job-header">
               <div>
-                <h3>Senior CLM Solutions Consultant</h3>
-                <div class="company">T1A | Remote</div>
+                <h3>Senior CLM Solutions Consultant, Data 360 Project Lead</h3>
+                <div class="company">T1A, customer data and CLM consultancy for banking and telecom | Remote</div>
               </div>
               <div class="period">Jan 2025 - Present</div>
             </div>
+            <p class="company">Lead of analytics and development on a Salesforce Data 360 + Marketing Cloud implementation at a retail bank (developer, QA, PM in the team); project management responsibilities since 2026.</p>
+
+            <p class="group">Data 360 at scale</p>
             <ul>
-              <li>Customer lifecycle, decisioning, and reporting for telecom and banking—integrations, live campaign logic, and cloud reporting.</li>
-              <li>Configured real-time campaign logic and validation in SAS RTDM.</li>
-              <li>Cloud reporting on Azure, Databricks, and Power BI for monitoring and standard stakeholder packs.</li>
-              <li>Rolled out Salesforce Data Cloud and SFMC for a bank: unified profiles and lifecycle use cases across channels.</li>
+              <li>Designed and ran a Data 360 implementation with ~866K unified customer profiles: ~30 custom data streams and DMOs; the largest source has 1.1M+ records and grows by ~20K a day.</li>
+              <li>Set up and validated identity resolution rules, and reconciled segment counts with the raw data down to the exact profile.</li>
+              <li>Built 10 complex segments that feed SFMC journeys, including telemarketing: abandoned credit application → SFMC journey → call-center tasks.</li>
+              <li>Designed the main-offer selection logic (a priority score as a formula field in activation) after Calculated Insights proved unworkable for the case.</li>
+              <li>Built Apex-based freshness monitoring for Data 360 streams that flags stale and future-dated source data.</li>
+            </ul>
+
+            <p class="group">Data quality and integrations</p>
+            <ul>
+              <li>Led root-cause analysis of a custom-channel delivery incident; designed the snapshot-per-version fix and the acceptance criteria.</li>
+              <li>Traced integration and call-center webhook errors to their root causes, with an owner for each.</li>
+              <li>Consolidated journey history and control groups across campaigns.</li>
+            </ul>
+
+            <p class="group">AI in delivery</p>
+            <ul>
+              <li>Built a reusable LLM workflow for the project: custom Claude skills for SFMC SQL rules and project tasks, plus a structured project memory used as LLM context.</li>
+              <li>Used AI agents to produce code-level documentation of a Java / Kubernetes notification backend from its source code and git history.</li>
+              <li>Replaced Data 360 LLM-based fuzzy name matching, which failed on names written in different scripts, with a normalization layer (mapping table + transform) and contact-point match rules.</li>
+              <li>Defined three priority ML use cases on Data 360 (campaign response propensity, credit offer acceptance, spend-based segmentation), mapped their data dependencies and produced a delivery estimate.</li>
+              <li>Automated Data 360 solution documentation from the org's metadata APIs (streams, DLO/DMO mappings, segments, permissions) instead of writing it by hand; generalized the approach into data360-autodoc, my open-source tool.</li>
+            </ul>
+
+            <p class="group">Delivery</p>
+            <ul>
+              <li>Scoped the next phase (MobilePush SDK, next-best-offer, pre-approved loans) and ran the MobilePush workshop for the bank and its app team.</li>
+              <li>Configured real-time campaign logic in SAS RTDM for a telecom client; built Azure Databricks / Power BI reporting for monitoring and stakeholder packs.</li>
             </ul>
           </article>
 
@@ -264,16 +256,16 @@
             <div class="job-header">
               <div>
                 <h3>Lead Data Analyst</h3>
-                <div class="company">GlowByte Consulting | Remote</div>
+                <div class="company">GlowByte Consulting, CRM, CDP and customer intelligence for banks | Remote</div>
               </div>
               <div class="period">Dec 2022 - Dec 2024</div>
             </div>
             <ul>
-              <li>Led migration from SAS RTDM to CM Ocean and owned QA, monitoring, and delivery across fintech and martech projects.</li>
-              <li>Migrated marketing campaigns, customer segments, and underlying data (Oracle to Postgres and Tarantool) to CM Ocean over 6 months — 5 complex flows fully re-implemented on the new stack.</li>
-              <li>Built Kafka topic monitoring for campaign triggers: tracked input parameter consumption, detected failures, and automated campaign restarts via a custom API module.</li>
-              <li>Automated functional and load testing, replacing manual execution with structured frameworks.</li>
-              <li>Built team onboarding infrastructure — internal Wiki and Telegram knowledge hub.</li>
+              <li>Led the migration from SAS RTDM / MA to CM Ocean, a custom CDP on Kubernetes with Kafka and Apache Flink, at a bank with 30M+ retail customers; owned QA, monitoring and delivery.</li>
+              <li>Migrated marketing campaigns, customer segments and underlying data (Oracle → PostgreSQL and Tarantool) in 6 months; 5 complex flows fully re-implemented on the new stack, with both platforms run in parallel until results matched.</li>
+              <li>Built Kafka monitoring for a shared real-time trigger: ~30 campaigns read one incoming topic; tracked parameter consumption, detected failures and restarted campaigns automatically through a custom API module.</li>
+              <li>Wrote Python / Airflow pipelines and scripts; replaced manual functional and load testing with automated frameworks.</li>
+              <li>Set up team onboarding: internal wiki and a knowledge hub.</li>
             </ul>
           </article>
 
@@ -286,10 +278,8 @@
               <div class="period">Oct 2020 - Dec 2022</div>
             </div>
             <ul>
-              <li>Delivered marketing decisioning cases in SAS RTDM and SAS MA for one of Russia's largest banks, and built the testing infrastructure around them.</li>
-              <li>Implemented 15+ marketing cases — offer recalculation, card issuance, installment products, and transactional triggers — from campaign brief to production.</li>
-              <li>Replaced manual log-based testing with SoapUI and Postman automation, running multiple scenarios in parallel with structured output.</li>
-              <li>Extended test coverage to load simulation, verifying system stability under campaign traffic.</li>
+              <li>Implemented 15+ real-time and batch decisioning cases in SAS RTDM and SAS MA for one of the largest banks in the region (offer recalculation, card issuance, instalment products, transactional triggers), from campaign brief to production.</li>
+              <li>Replaced manual log-based testing with SoapUI and Postman automation running scenarios in parallel; extended coverage to load simulation under campaign traffic.</li>
             </ul>
           </article>
 
@@ -297,17 +287,14 @@
             <div class="job-header">
               <div>
                 <h3>Data Analyst</h3>
-                <div class="company">KORUS Consulting | Saint Petersburg, Russia (Remote)</div>
+                <div class="company">KORUS Consulting, retail planning systems | Saint Petersburg (Remote)</div>
               </div>
               <div class="period">Jun 2018 - Oct 2020</div>
             </div>
             <ul>
-              <li>Implemented retail planning systems for food and fashion clients across Russia and Europe — automating workflows that previously ran in Excel.</li>
-              <li>Implemented Oracle Hyperion for a major food retailer, replacing manual Excel consolidation and adding new planning dimensions for their first online sales channel.</li>
-              <li>Led TXT Retail implementation for a large fashion retailer from scratch — automated seasonal merchandise planning, markdown calculations, and assortment metrics.</li>
-              <li>Delivered Armonica Retail for a European fashion e-tailer — seasonal financial planning from strategic targets to buyer plans with multi-level drill-down for merchandising teams.</li>
-              <li>Built plan vs actual dashboards in Power BI and Tableau with Python, giving buyers and merchants a unified view across planning horizons.</li>
-              <li>Prepared solution documentation and led UAT sessions with 25+ users.</li>
+              <li>Led a TXT Retail implementation for a large fashion retailer from scratch: seasonal merchandise planning, markdown calculations and assortment metrics that previously ran in Excel.</li>
+              <li>Delivered Armonica Retail for a European fashion e-tailer and Oracle Hyperion for a major food retailer (planning dimensions for its first online channel).</li>
+              <li>Built plan-vs-actual dashboards in Power BI and Tableau with Python; wrote solution documentation and led UAT with 25+ users.</li>
             </ul>
           </article>
 
@@ -315,12 +302,12 @@
             <div class="job-header">
               <div>
                 <h3>Finance Analyst</h3>
-                <div class="company">Sberbank | Saint Petersburg, Russia (Hybrid)</div>
+                <div class="company">Sberbank | Saint Petersburg</div>
               </div>
               <div class="period">Dec 2015 - May 2018</div>
             </div>
             <ul>
-              <li>Automated financial reporting and built accounting validation for IFRS compliance at one of Russia's largest banks.</li>
+              <li>Automated financial reporting and built accounting validation for IFRS compliance (SQL, VBA, financial modelling).</li>
             </ul>
           </article>
         </div>
@@ -329,29 +316,29 @@
       <section>
         <h2>Education</h2>
         <div class="skills">
-          <p><strong>Bachelor of Engineering - BE, Computer Programming</strong> | Peter the Great St. Petersburg Polytechnic University (Sep 2019 - Mar 2021)</p>
+          <p><strong>Bachelor of Engineering, Computer Programming</strong> | Peter the Great St. Petersburg Polytechnic University (2019 - 2021)</p>
           <p><strong>Master of Economics</strong> | Tula State University (2011 - 2017)</p>
+          <p><strong>Certificates:</strong> Data Visualisation and BI Tools, Yandex Practicum (2024); Data Analyst, 240 h, Yandex Practicum (2020)</p>
         </div>
       </section>
 
       <section>
         <h2>Languages</h2>
         <div class="skills">
-          <p><strong>English:</strong> Professional working proficiency (B1/B2)</p>
-          <p><strong>Russian:</strong> Native</p>
-          <p><strong>Spanish:</strong> Elementary proficiency</p>
+          <p>English: B2 (daily client-facing work) · Russian: native · Spanish: A2</p>
         </div>
       </section>
 
       <section>
-        <h2>Certifications</h2>
+        <h2>Open Source</h2>
         <div class="skills">
-          <p><strong>Data Visualisation and Introduction to BI-Tools</strong> | Yandex Practicum (Sep 2024)</p>
-          <p><strong>Data Analyst</strong> | Yandex Practicum (Jan 2020)</p>
+          <p><strong><a href="https://github.com/valentinatihova/data360-autodoc">data360-autodoc</a></strong> (author, <a href="https://pypi.org/project/data360-autodoc/">PyPI</a> 0.4.1): Python CLI that documents a Salesforce Data 360 org from its REST and metadata APIs, diffs snapshots and fails a CI build on schema drift (<code>--fail-on-change</code>). Write-up: <a href="https://valentinatihova.com/article/data360-schema-drift-ci/">valentinatihova.com</a>.</p>
+          <p><strong><a href="https://github.com/valentinatihova/data360-skills">data360-skills</a></strong> (author): read-only Agent Skills for Data 360 that work in Claude Code, Cursor and Codex.</p>
+          <p><strong><a href="https://github.com/hardisgroupcom/sfdx-hardis/pull/2360">sfdx-hardis #2360</a></strong> (merged): data dictionary support for Data Cloud objects and their relationships.</p>
+          <p><strong>OpenMetadata <a href="https://github.com/open-metadata/OpenMetadata/pull/36000">#36000</a>, <a href="https://github.com/open-metadata/OpenMetadata/pull/36002">#36002</a></strong> (merged): Salesforce Data 360 connector reads ssot metadata in one call and maps DATE_TIME fields to DATETIME.</p>
+          <p><strong><a href="https://github.com/valentinatihova/sfmc-false-opens">sfmc-false-opens</a></strong> (author): SFMC Data View analysis that flags bot opens and cleans engagement reporting.</p>
         </div>
       </section>
-
-      <p class="footer-note">Use the "Download PDF" button above to save or print this CV.</p>
     </main>
   </body>
 </html>
