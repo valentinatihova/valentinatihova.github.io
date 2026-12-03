@@ -37,7 +37,7 @@ export const profile = {
         "Automated functional and load testing, replacing manual execution with structured frameworks.",
         "Built team onboarding infrastructure — internal Wiki and Telegram knowledge hub."
       ],
-      tools: ["Apache Airflow", "Python", "Docker", "Kubernetes", "Kafka", "ETL", "Pandas", "Scikit-learn", "SQL", "A/B Testing"]
+      tools: ["Apache Airflow", "Apache Flink", "Python", "Docker", "Kubernetes", "Kafka", "ETL", "Pandas", "Scikit-learn", "SQL", "A/B Testing"]
     },
     {
       company: "GlowByte Consulting",
